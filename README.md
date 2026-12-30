@@ -16,3 +16,11 @@ Version 0.2.1: [P4P-Typst-Renderer-Setup-0.2.1.exe](https://github.com/pro4dynam
 
 SHA-256: `adc2024636b0613ef5101f6d0ec290db8f472b20d348c1da2d76339b80c7bcc4`
 <!-- P4P-Typst-Renderer-Setup:end -->
+
+<!-- P4P-Design-Service-Setup:start -->
+## P4P Design Service
+
+Version 0.2.1: [P4P-Design-Service-Setup-0.2.1.exe](https://github.com/pro4dynamix/p4p-releases/releases/download/P4P-Design-Service-Setup-v0.2.1/P4P-Design-Service-Setup-0.2.1.exe)
+
+SHA-256: `1cc7581f494186af9195aad445b37293416b052c7af17cd2f27e0f7256866afe`
+<!-- P4P-Design-Service-Setup:end -->
