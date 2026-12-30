@@ -20,7 +20,7 @@ SHA-256: `bfe0b71aae6cd8682bfcf3a5a54d164486c22a1f23c7af18a4674f60f053a3cb`
 <!-- P4P-Design-Service-Setup:start -->
 ## P4P Design Service
 
-Version 0.2.1: [P4P-Design-Service-Setup-0.2.1.exe](https://github.com/pro4dynamix/p4p-releases/releases/download/P4P-Design-Service-Setup-v0.2.1/P4P-Design-Service-Setup-0.2.1.exe)
+Version 0.3.0: [P4P-Design-Service-Setup-0.3.0.exe](https://github.com/pro4dynamix/p4p-releases/releases/download/P4P-Design-Service-Setup-v0.3.0/P4P-Design-Service-Setup-0.3.0.exe)
 
-SHA-256: `1cc7581f494186af9195aad445b37293416b052c7af17cd2f27e0f7256866afe`
+SHA-256: `bcac7928e582478100bd1d2b98a5866a793104ebf6d1cba63b09e38fec99b9a6`
 <!-- P4P-Design-Service-Setup:end -->
